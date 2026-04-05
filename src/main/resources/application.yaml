@@ -1,0 +1,26 @@
+solr:
+  base-url: http://localhost:8981/solr
+  userName: admin
+  password: admin@dev1
+
+backup:
+  collectionName: case
+  backupName: case_backup
+  location: /var/solr/data/backups
+  asyncId: ""
+
+management:
+  server:
+    port: 8443
+    base-path: /acutator
+  endpoint:
+    health:
+      probes:
+        enabled: true
+  health:
+    readinessstate:
+      enabled: true
+
+spring:
+  main:
+    web-application-type: none
